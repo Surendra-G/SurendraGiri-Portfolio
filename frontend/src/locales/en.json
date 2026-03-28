@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Surendra Giri",
+    "roles": [
+      "Full Stack Developer",
+      "Aspiring Machine Learning Engineer",
+      "UI/UX Enthusiast"
+    ],
+    "tagline": "Building intelligent systems and beautiful interfaces — one line of code at a time.",
+    "cta_projects": "View Projects",
+    "cta_contact": "Contact Me",
+    "scroll": "Scroll"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Passionate developer crafting digital experiences",
+    "bio1": "I'm a Full Stack Developer and Aspiring Machine Learning Engineer from Nepal 🇳🇵, passionate about building scalable web applications and intelligent systems. I love turning complex problems into elegant, user-friendly solutions.",
+    "bio2": "When I'm not coding, I explore machine learning research, contribute to open source, and enjoy the beauty of the Himalayas.",
+    "skills_title": "Technical Skills",
+    "download_cv": "Download CV",
+    "stat1_value": "3 ",
+    "stat1_label": "Months Experience",
+    "stat2_value": "6+",
+    "stat2_label": "Projects Done",
+    "stat3_value": "10+",
+    "stat3_label": "GitHub Repos"
+  },
+  "projects": {
+    "title": "My Projects",
+    "subtitle": "A showcase of my best work in web development and machine learning",
+    "view_github": "GitHub",
+    "view_link": "Link",
+    "view_live": "Live Demo",
+    "close": "Close",
+    "tech_stack": "Tech Stack",
+    "filters": {
+      "all": "All",
+      "fullstack": "Full Stack",
+      "ml": "Machine Learning",
+      "dl": "Deep Learning"
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "My professional journey so far"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's build something amazing together",
+    "name_label": "Your Name",
+    "name_placeholder": "John Doe",
+    "email_label": "Your Email",
+    "email_placeholder": "john@example.com",
+    "message_label": "Your Message",
+    "message_placeholder": "Tell me about your project or just say hi...",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent! I'll get back to you soon. 🎉",
+    "error": "Oops! Something went wrong. Please try again.",
+    "social_title": "Or connect with me on",
+    "validation": {
+      "name_required": "Name is required",
+      "email_required": "Email is required",
+      "email_invalid": "Please enter a valid email",
+      "message_required": "Message is required",
+      "message_min": "Message must be at least 10 characters"
+    }
+  },
+  "footer": {
+    "tagline": "Building the future, one line at a time.",
+    "copyright": "© {{year}} Surendra Giri. All rights reserved.",
+    "made_with": "Lovely Meeting you - Have a Great Day - Keep Smiling 😊"
+  }
+}
